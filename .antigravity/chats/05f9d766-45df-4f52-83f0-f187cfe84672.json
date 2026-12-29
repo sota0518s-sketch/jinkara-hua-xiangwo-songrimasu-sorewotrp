@@ -3,6 +3,43 @@
   "name": "今から画像を送ります。それをTRPGのオンラインセッションで使えるようなデジタルデータに変換してください",
   "createdAt": "2026-12-29T06:56:46.914Z",
   "filename": "05f9d766-45df-4f52-83f0-f187cfe84672.json",
-  "geminiStarted": false,
-  "messages": []
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "ac6011a3-0321-4209-9a77-8d57c44fb71e",
+      "role": "user",
+      "content": "今から画像を送ります。それをTRPGのオンラインセッションで使えるようなデジタルデータに変換してください",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-29T06:56:48.585Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "adc22775-3d97-4d00-a38f-a7be2e6a471e",
+      "role": "agent",
+      "content": "はい、準備できています。画像をそのまま送ってください。\n\nあわせて、わかる範囲で以下も教えていただけると、より使いやすい形式で作成できます。\n\n- **画像の種類**：キャラクターシート / マップ / ハンドアウト・資料 / 立ち絵・駒 など\n- **TRPGシステム**：CoC（6版・7版）、D&D 5e、SW2.5、エモクロア など\n- **使用ツール・出力形式**：ココフォリア（駒JSON・チャットパレット）、ユドナリウム、いあきゃら、Markdown / JSON / 画像加工（透過・トリミング・グリッド調整）など\n\n画像だけでも大丈夫ですので、お送りいただいた内容を見て確認します。",
+      "status": "completed",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "ac6011a3-0321-4209-9a77-8d57c44fb71e",
+      "created_at": "2026-12-29T06:56:57.845Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "861bae81-b8e4-4785-8517-72d960d38177",
+      "role": "user",
+      "content": "I attached images: .antigravity/uploads/photo-1798527424-1.jpg, .antigravity/uploads/photo-1798527424-2.jpg, .antigravity/uploads/photo-1798527425-3.jpg, .antigravity/uploads/photo-1798527425-4.jpg.\n\nこれらです",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-29T06:57:17.367Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
