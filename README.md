@@ -1,0 +1,2 @@
+# jinkara-hua-xiangwo-songrimasu-sorewotrp
+今から画像を送ります。それをTRPGのオンラインセッションで使えるようなデジタルデータに変換してください
